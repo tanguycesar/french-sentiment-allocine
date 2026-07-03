@@ -1,0 +1,92 @@
+[
+  {
+    "review": "Un film si mauvais que ca en devient cosmique. Tout est raté dans ce film complêtement débil, les dialogues sont mauvais, la mise en scène est affligeante, les acteurs sont ratés, le doublage est pathétique, le scénario n'a aucun sens, les effets spéciaux ont visiblement été trav",
+    "true": 1,
+    "pred": 0,
+    "p_pos": 0.002
+  },
+  {
+    "review": "\"Ceux qui restent\" fut l'excellente surprise française de la rentrée 2008.Un film magnifique,à la fois pudique,sensible et puissant.Un véritable tour de force réalisé par Anne Le Ny,une actrice cantonnée au second rôle,qui révèle tout son talent d'écriture et de réalisation.Les t",
+    "true": 0,
+    "pred": 1,
+    "p_pos": 0.996
+  },
+  {
+    "review": "J'ai été très déçu par \"Les fils de l'Homme\", car il avait tout pour être bon : un bon réalisateur, des bons acteurs ( Clive Owen et Michael Caine en s'en sortent pas trop mal, et Julianne Moore ne tient tellement pas longtemps que l'on se demande tout le film si elle va revenir ",
+    "true": 1,
+    "pred": 0,
+    "p_pos": 0.005
+  },
+  {
+    "review": "Grosse fatigue est une bonne comédie.Le scénario est original,prenant et bien construit.La mise en scène,d'un niveau correcte,est classique, certaines scènes contiennent une légère touche de fantastique.Le rythme est soutenue(aucun temps mort).Bon prestation de Michel Blanc,attac",
+    "true": 0,
+    "pred": 1,
+    "p_pos": 0.993
+  },
+  {
+    "review": "Ah!! Un bon gros nanar comme je les aime. Les personnages sont d'un ridicule et leurs acteurs pas crédibles, même en mode comédie, aussi bien les rangers moustachus avec le stagiaire, la pote avec son arc, et les orques à la \"seigneur des anneaux\" ratés. Le scénario aurait pu pas",
+    "true": 1,
+    "pred": 0,
+    "p_pos": 0.007
+  },
+  {
+    "review": "Non, non, non, il a pas une vie super. Il a un bébé, et les bébé c'est chiant. Ouai, oui, ouai, et quoi, ben oui on a couché. Bof, j'en sais rien, je sais pas je te dis, non y a rien à attendre, non mais il est parti faire je ne sais pas quoi dans je ne sais quel pays éloigné pou",
+    "true": 1,
+    "pred": 0,
+    "p_pos": 0.01
+  },
+  {
+    "review": "Ce petit road movies nous fait decouvrir la France sous son aspect gastronomique à vous faire saliver de gourmandise. Les yeux aussi prennent plaisir à decouvrir ou revoir notre patrimoine accompagné de commentaires historiques ou culturel. Et puis, cerise sur le gâteau j'ai trou",
+    "true": 0,
+    "pred": 1,
+    "p_pos": 0.988
+  },
+  {
+    "review": "4 étoiles pour DOUCHET (ex-ce-llent!) 4 étoiles pour ROUCH (ex-ce-llent!) 4 étoiles pour POLLET (ex-ce-llent!) 2 étoiles pour CHABROL (une idée fort intéressante, mais exploitée en dilettante...) 2 étoiles pour ROHMER (idem) 1 étoile pour GODARD (une grosse déception, un air de d",
+    "true": 1,
+    "pred": 0,
+    "p_pos": 0.016
+  },
+  {
+    "review": "Une ode entière à la gloire de Catherine Deneuve,dans une mise en abîme surprenante entre sa vie amoureuse réelle et fictionnelle.Il faut dépasser le titre peu engageant:\"Je vous aime\",pour véritablement apprécier ce mélodrame fragmenté,où une femme farouchement indépendante,ne p",
+    "true": 0,
+    "pred": 1,
+    "p_pos": 0.984
+  },
+  {
+    "review": "Un pure chef d'oeuvre du 7ème art que le film avalon nous montre.Un film dont la musiques et l'action sont de bonnes qualitées et qu'il n'est à manquer sous aucun prétexte. EXCELLENT à voir un film avoir en dvd.",
+    "true": 0,
+    "pred": 1,
+    "p_pos": 0.982
+  },
+  {
+    "review": "Des stock-shots de documentaires en-veux-tu-en-voilà, des acteurs écœurants d’amateurisme, des zombies à peine peinturlurés en vert, des scènes de baignades dans un lac boueux tournés dans une piscine d’un bleu corallien dont on distingue nettement les bords (et l’échelle !), une",
+    "true": 1,
+    "pred": 0,
+    "p_pos": 0.021
+  },
+  {
+    "review": "Ce film est trop mortel !! Pour un film à petit Budget, il est franchement pas dégueulasse,ceux qui possèdent un gros budget devrait prendre exemple. Les effets spéciaux sont pas mal, l'histoire tient carrément la route, c'est très loin d'être un navet. Enfin des gens de créatif,",
+    "true": 1,
+    "pred": 0,
+    "p_pos": 0.026
+  },
+  {
+    "review": "Réalisé par Tommy Lee Jones, qui s’octroie son rôle préféré, un vieux cow-boy renégat sans peur à l’humour caustique, The Homesman est un film à part, une sorte de roadmovie à cheval dans un Far West déjà corrompu par l’argent et contaminé par la religion. Cette rencontre à la fo",
+    "true": 0,
+    "pred": 1,
+    "p_pos": 0.969
+  },
+  {
+    "review": "Le film est un vrai vent de fraicheur. On a l'impression de prendre un énorme bol d'air aux côtés des merveilleux minois des enfants. Jugnot trés bien dans son rôle ( toujours un peu le français moyen - décidement c'est le rôle de sa vie - ) mais qui au fur et à mesure fait montr",
+    "true": 0,
+    "pred": 1,
+    "p_pos": 0.964
+  },
+  {
+    "review": "Une heure et demie de dénonciation, mais qui dans le fonds ne nous apprend rien de nouveau. Bref, un film intéressant, sans plus.",
+    "true": 1,
+    "pred": 0,
+    "p_pos": 0.037
+  }
+]
